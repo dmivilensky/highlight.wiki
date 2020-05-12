@@ -1,7 +1,3 @@
-![alt text][logo]
-
-[logo]: https://github.com/dmivilensky/highlight/blob/master/logo.png
-
 ## Установка
 
 ####**_Скачайте:_**
