@@ -37,6 +37,7 @@ git clone "https://github.com/dmivilensky/highlight.git"
     ```
 - Убедитесь, что линия load proxy_module в httpd.conf: LoadModule proxy_module modules/mod_proxy.so есть и разкомментарена (нет # в начале)
 - Убедитесь, что линия load proxy_http_module в httpd.conf: LoadModule proxy_http_module modules/mod_proxy_http.so есть и разкомментарена (нет # в начале)
+
 **_Измените:_**
 - shell_scripts/start_django параметр USER на юзера под которым запускается apache
     ```shell script
