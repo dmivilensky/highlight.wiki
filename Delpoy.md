@@ -47,6 +47,7 @@ git clone "https://github.com/dmivilensky/highlight.git"
 - shell_scripts/start_server параметр apachectl на имя apache (обычно apache2)
 - в папке python scripts добавьте mail.ini с реквизитами почтового ящика
     ```ini
+  [Credentials]
   user= # почтовый ящик
   pwd= # пароль
     ```
