@@ -45,7 +45,11 @@ git clone "https://github.com/dmivilensky/highlight.git"
   ps -Aj | grep httpd # Узнать юзера, если апач запущен (юзер это 1 колонка)
     ```
 - shell_scripts/start_server параметр apachectl на имя apache (обычно apache2)
-- в папке python scripts добавьте main.ini с реквизитами почтового ящика
+- в папке python scripts добавьте mail.ini с реквизитами почтового ящика
+    ```ini
+  user= # почтовый ящик
+  pwd= # пароль
+    ```
 
 ## Запуск
 
