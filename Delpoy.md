@@ -55,7 +55,7 @@ git clone "https://github.com/dmivilensky/highlight.git"
       ```shell script
     shell_scripts/init_ini -l [почтовый ящик] -p [пароль от ящика]         # Аргументы опциональны
       ```
-  **ИЛИ**
+    **ИЛИ**
   - В папке python scripts добавьте mail.ini с реквизитами почтового ящика
       ```ini
     [Credentials]
