@@ -51,12 +51,12 @@ git clone "https://github.com/dmivilensky/highlight.git"
     ```
 
   Если хотите изменить почтовый адрес:
-  - Запустите:
+  (*) Запустите:
       ```shell script
     shell_scripts/init_ini -l [почтовый ящик] -p [пароль от ящика]         # Аргументы опциональны
       ```
     **ИЛИ**
-  - В папке python scripts добавьте mail.ini с реквизитами почтового ящика
+  () В папке python scripts добавьте mail.ini с реквизитами почтового ящика
       ```ini
     [Credentials]
     user= # почтовый ящик
