@@ -47,16 +47,17 @@ git clone "https://github.com/dmivilensky/highlight.git"
 - shell_scripts/start_server параметр apachectl на имя apache (обычно apache2)
 - Запустите:
     ```shell script
-  shell_scripts/setup -l [почтовый ящик] -p [пароль от ящика]          # Сетап, аргументы опциональны (нужны для настройки мейлера сайта)
+  shell_scripts/setup -l [почтовый ящик] -p [пароль от ящика]      # Сетап, аргументы опциональны\n
+ (нужны для настройки мейлера сайта)
     ```
 
-  Если хотите изменить почтовый адрес:
-  - (x) Запустите:
+  _Если хотите изменить почтовый адрес:_
+  - [x] Запустите:
       ```shell script
-    shell_scripts/init_ini -l [почтовый ящик] -p [пароль от ящика]         # Аргументы опциональны
+    shell_scripts/init_ini -l [почтовый ящик] -p [пароль от ящика]     # Аргументы опциональны
       ```
   **ИЛИ**
-  - ( ) В папке python scripts добавьте mail.ini с реквизитами почтового ящика
+  - [ ] В папке python scripts добавьте mail.ini с реквизитами почтового ящика
       ```ini
     [Credentials]
     user= # почтовый ящик
