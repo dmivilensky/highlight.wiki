@@ -47,8 +47,7 @@ git clone "https://github.com/dmivilensky/highlight.git"
 - shell_scripts/start_server параметр apachectl на имя apache (обычно apache2)
 - Запустите:
     ```shell script
-  shell_scripts/setup -l [почтовый ящик] -p [пароль от ящика]      # Сетап, аргументы опциональны\n
- (нужны для настройки мейлера сайта)
+  shell_scripts/setup -l [почтовый ящик] -p [пароль от ящика]      # Сетап, аргументы опциональны (нужны для настройки мейлера сайта)
     ```
 
   _Если хотите изменить почтовый адрес:_
