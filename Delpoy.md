@@ -45,24 +45,34 @@ git clone "https://github.com/dmivilensky/highlight.git"
   ps -Aj | grep httpd # Узнать юзера, если апач запущен (юзер это 1 колонка)
     ```
 - shell_scripts/start_server параметр apachectl на имя apache (обычно apache2)
-- в папке python scripts добавьте mail.ini с реквизитами почтового ящика
-    ```ini
-  [Credentials]
-  user= # почтовый ящик
-  pwd= # пароль
+- Запустите:
+    ```shell script
+  shell_scripts/setup -l [почтовый ящик] -p [пароль от ящика]          # Сетап, аргументы опциональны (нужны для настройки мейлера сайта)
     ```
+
+  Если хотите изменить почтовый адрес:
+  - Запустите:
+      ```shell script
+    shell_scripts/init_ini -l [почтовый ящик] -p [пароль от ящика]         # Аргументы опциональны
+      ```
+  **ИЛИ**
+  - В папке python scripts добавьте mail.ini с реквизитами почтового ящика
+      ```ini
+    [Credentials]
+    user= # почтовый ящик
+    pwd= # пароль
+      ```
 
 ## Запуск
 
 ```shell script
-shell_scripts/setup           # Сетап
 shell_scripts/start_server    # Запуск сервера
 ```
 
 ## Обслуживание
 
 ```shell script
-shell_scripts/stфке_django     # Запуск бэкграунда сервера
+shell_scripts/start_django     # Запуск бэкграунда сервера
 shell_scripts/restart_django   # Перезапуск бэкграунда сервера
 shell_scripts/stop_django      # Остановка бэкграунда сервера
 ```
